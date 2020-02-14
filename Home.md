@@ -1,14 +1,14 @@
 Welcome to the Salt-Cheat-Sheet wiki!
 
 Salt install on CentOS 7
-[https://repo.saltstack.com/#rhel](https://repo.saltstack.com/#rhel)
+* [https://repo.saltstack.com/#rhel](https://repo.saltstack.com/#rhel)
 
 Start/Stop/Restart Minion
-`systemctl <command> salt-minion`
+* `systemctl <command> salt-minion`
 
 #Debug the minion (Can't have minion running at same time)
-`salt-minion -l debug`
+* `salt-minion -l debug`
 
 #Beacon directory
-`/etc/salt/beacons.d`
+* `/etc/salt/beacons.d`
 
