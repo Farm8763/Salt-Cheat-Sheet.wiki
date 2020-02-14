@@ -15,5 +15,5 @@ Start/Stop/Restart Minion
 #Develop branch
 * https://docs.saltstack.com/en/develop/ref/beacons/all/salt.beacons.http_status.html
 
-#Basic http query on a minion
+#Basic http query on a minion from master
 * `salt '*' http.query https://example.com`
