@@ -7,3 +7,5 @@
 * Edit the /etc/minion file on the minion
 * * Set the master hostname
 * * Set the id of the minion (eg. salt-minion-01)
+* Start the minion
+* Accept the minion on the salt master (salt-key -A)
