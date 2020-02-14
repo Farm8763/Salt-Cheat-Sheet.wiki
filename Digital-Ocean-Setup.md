@@ -1,0 +1,9 @@
+* Create Digital Ocean account
+* Spin up two CentOS 7 basic machines ($5/month/each package)
+* * Pick Toronto DC (if you want)
+* * In additional options select Private networking
+* Install salt-master on one, minion on the other
+* Add the salt-master ip and hostname to /etc/hosts on the minion
+* Edit the /etc/minion file on the minion
+* * Set the master hostname
+* * Set the id of the minion (eg. salt-minion-01)
