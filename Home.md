@@ -12,7 +12,7 @@ Start/Stop/Restart Minion
 #Beacon directory
 * `/etc/salt/beacons.d`
 
-#Develop branch
+#Develop branch http beacon
 * https://docs.saltstack.com/en/develop/ref/beacons/all/salt.beacons.http_status.html
 
 #Basic http query on a minion from master
