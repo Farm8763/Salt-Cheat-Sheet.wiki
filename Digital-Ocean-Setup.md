@@ -2,7 +2,7 @@
 * Spin up two CentOS 7 basic machines ($5/month/each package)
 * * Pick Toronto DC (if you want)
 * * In additional options select Private networking
-* Install salt-master on one, minion on the other (https://repo.saltstack.com/#rhel)
+* Install CentOS 7 PY3 salt-master on one, minion on the other (https://repo.saltstack.com/#rhel)
 * Add the salt-master ip and hostname to /etc/hosts on the minion
 * Edit the /etc/minion file on the minion
 * * Set the master hostname
