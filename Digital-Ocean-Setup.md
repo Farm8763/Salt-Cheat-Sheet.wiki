@@ -11,3 +11,6 @@ Instructions to create a simple Salt master and Salt minion on CentOS
 * Set the id of the minion (eg. salt-minion-01)
 6. Start the minion `systemctl start salt-minion`
 7. Accept the minion on the salt master `salt-key -A`
+
+Setting up states
+1. Edit /etc/salt/master to enable state tree (https://docs.saltstack.com/en/latest/topics/tutorials/states_pt1.html)
