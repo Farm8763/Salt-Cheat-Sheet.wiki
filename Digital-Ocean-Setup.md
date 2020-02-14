@@ -1,3 +1,5 @@
+Instructions to create a simple Salt master and Salt minion on CentOS
+
 1. Create Digital Ocean account
 2. Spin up two CentOS 7 basic machines ($5/month/each package)
 * Pick Toronto DC (if you want)
