@@ -12,3 +12,5 @@ Start/Stop/Restart Minion
 #Beacon directory
 * `/etc/salt/beacons.d`
 
+#Develop branch
+* https://docs.saltstack.com/en/develop/ref/beacons/all/salt.beacons.http_status.html
