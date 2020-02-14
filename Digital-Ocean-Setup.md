@@ -8,4 +8,4 @@
 * Set the master hostname
 * Set the id of the minion (eg. salt-minion-01)
 6. Start the minion `systemctl start salt-minion`
-7. Accept the minion on the salt master (salt-key -A)
+7. Accept the minion on the salt master `salt-key -A`
