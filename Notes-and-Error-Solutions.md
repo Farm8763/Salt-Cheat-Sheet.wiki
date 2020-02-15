@@ -1,5 +1,5 @@
 ##  Problem
-Error message when installing/verifying package installation. Eg:
+Error message when installing/verifying package installation. Eg. Using the state example (https://docs.saltstack.com/en/latest/topics/tutorials/states_pt1.html) to install vim.
 ```
 salt-minion-01:
 ----------
