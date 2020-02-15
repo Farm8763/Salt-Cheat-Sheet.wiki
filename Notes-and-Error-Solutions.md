@@ -61,4 +61,4 @@ Failed:    1
 ```
 
 ### Solution
-It could be that you didn't restart the master after editing the `/etc/salt/master` file, or in my case I made a typo in my top.sls file so I guess it couldn't be parsed.
+It could be that you didn't restart the salt master service after editing the `/etc/salt/master` file, or in my case I made a typo in my top.sls file so I guess it couldn't be parsed.
