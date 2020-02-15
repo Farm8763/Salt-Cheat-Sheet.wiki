@@ -15,3 +15,9 @@ Start/Stop/Restart Minion
 
 #Basic http query on a minion from master
 * `salt '*' http.query https://example.com`
+
+#Kill Salt Master process
+* `pkill salt-master`
+
+#Start Salt Master process
+* `salt-master -d`
