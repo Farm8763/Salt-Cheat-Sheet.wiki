@@ -23,7 +23,7 @@
 `$ModLoad imtcp 
 $InputTCPServerRun 514`
 
-#TODO fix #5
+#TODO fix #5, skip for now
 
 5. Right below add:
 ```
