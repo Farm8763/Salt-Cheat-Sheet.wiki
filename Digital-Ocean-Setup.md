@@ -15,3 +15,18 @@ Instructions to create a simple Salt master and Salt minion on CentOS
 
 Setting up states
 1. Edit /etc/salt/master to enable state tree (https://docs.saltstack.com/en/latest/topics/tutorials/states_pt1.html)
+
+Syslog setup
+1. Spin up a new CentOS 7 basic machine
+* Pick Toronto DC (if you want)
+* In additional options select Private networking
+2. SSH into the new CentOS syslog machine
+3. Edit the syslog config `vim /etc/rsyslog.conf`
+4. Uncomment the listener UDP setting:
+`$ModLoad imtcp 
+$InputTCPServerRun 514`
+5. Right below add:
+```
+$template RemoteLogs,"/var/log/%HOSTNAME%/%PROGRAMNAME%.log"
+. ?RemoteLogs & ~
+```
