@@ -6,7 +6,7 @@ Instructions to create a simple Salt master and Salt minion on CentOS
 * In additional options select Private networking
 3. SSH into the CentOS machines 
 4. Install CentOS 7 PY3 salt-master on one, minion on the other (https://repo.saltstack.com/#rhel)
-5. Add the salt-master ip and hostname to /etc/hosts on the minion
+5. Add the salt-master (private) ip and hostname to /etc/hosts on the minion
 6. Edit the /etc/minion file on the minion
 * Set the master hostname
 * Set the id of the minion (eg. salt-minion-01)
@@ -37,3 +37,6 @@ $template FromIp,"/var/log/%FROMHOST-IP%.log"
 7. Test the config
 * from the salt master (using the server IP): `logger --server 10.137.80.209 helloword
 * on the syslog server check for 'helloworld' message: `tail /var/log/messages`
+8. Add the salt-master (private) ip and hostname to /etc/hosts
+9. Install + configure minion (same as salt-minion-01, with different name)
+10. 
