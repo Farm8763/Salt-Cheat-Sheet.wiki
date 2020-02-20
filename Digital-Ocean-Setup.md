@@ -27,6 +27,6 @@ Syslog setup
 $InputTCPServerRun 514`
 5. Right below add:
 ```
-$template RemoteLogs,"/var/log/%HOSTNAME%/%PROGRAMNAME%.log"
-. ?RemoteLogs & ~
+$template FromIp,"/var/log/%FROMHOST-IP%.log" 
+. ?FromIp & ~ 
 ```
