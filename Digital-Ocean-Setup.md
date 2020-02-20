@@ -37,5 +37,14 @@ $template FromIp,"/var/log/%FROMHOST-IP%.log"
 8. Add the salt-master (private) ip and hostname to /etc/hosts
 9. Install + configure minion (same as salt-minion-01, with different name)
 
+# Setup Salt Master for syslog logging
+1. On the Salt master edit `/srv/salt/master`
+* Uncomment `log_file: udp://loghost:10514` and put your syslog server info eg. `log_file: udp://10.137.80.209:514`
+* Uncomment `log_level: warning` and change 'warning' to 'info'
+2. Restart Salt master process 
+* `pkill salt-master` 
+* `salt-master -d`
+3. Wait a minute for the master to come back up
+
 # Setting up states
 1. Edit /etc/salt/master to enable state tree (https://docs.saltstack.com/en/latest/topics/tutorials/states_pt1.html)
