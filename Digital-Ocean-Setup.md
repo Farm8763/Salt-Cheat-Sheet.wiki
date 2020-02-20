@@ -37,7 +37,7 @@ $template FromIp,"/var/log/%FROMHOST-IP%.log"
 8. Add the salt-master (private) ip and hostname to /etc/hosts
 9. Install + configure minion (same as salt-minion-01, with different name)
 
-# Setup Salt Master for syslog logging
+# Setup Salt Master for remote syslog logging
 1. On the Salt master edit `/srv/salt/master`
 * Uncomment `log_file: udp://loghost:10514` and put your syslog server info eg. `log_file: udp://10.137.80.209:514`
 * Uncomment `log_level: warning` and change 'warning' to 'info'
