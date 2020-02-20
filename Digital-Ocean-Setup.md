@@ -1,4 +1,4 @@
-Instructions to create a simple Salt master and Salt minion on CentOS
+# Instructions to create a simple Salt master and Salt minion on CentOS
 
 1. Create Digital Ocean account
 2. Spin up two CentOS 7 basic machines ($5/month/each package)
@@ -13,10 +13,7 @@ Instructions to create a simple Salt master and Salt minion on CentOS
 7. Start the minion `systemctl start salt-minion`
 8. Accept the minion on the salt master `salt-key -A`
 
-Setting up states
-1. Edit /etc/salt/master to enable state tree (https://docs.saltstack.com/en/latest/topics/tutorials/states_pt1.html)
-
-Syslog server setup
+# Syslog server setup
 1. Spin up a new CentOS 7 basic machine
 * Pick Toronto DC (if you want)
 * In additional options select Private networking
@@ -39,4 +36,6 @@ $template FromIp,"/var/log/%FROMHOST-IP%.log"
 * on the syslog server check for 'helloworld' message: `tail /var/log/messages`
 8. Add the salt-master (private) ip and hostname to /etc/hosts
 9. Install + configure minion (same as salt-minion-01, with different name)
-10. 
+
+# Setting up states
+1. Edit /etc/salt/master to enable state tree (https://docs.saltstack.com/en/latest/topics/tutorials/states_pt1.html)
