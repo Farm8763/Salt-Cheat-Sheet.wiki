@@ -32,7 +32,7 @@ $template FromIp,"/var/log/%FROMHOST-IP%.log"
 ```
 6. Restart rsyslog `systemctl restart rsyslog.service`
 7. Test the config
-* from the salt master (using the server IP): `logger --server 10.137.80.209 helloword
+* from the salt master (using the server IP): `logger --server 10.137.80.209 helloword`
 * on the syslog server check for 'helloworld' message: `tail /var/log/messages`
 8. Add the salt-master (private) ip and hostname to /etc/hosts
 9. Install + configure minion (same as salt-minion-01, with different name)
