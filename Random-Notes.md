@@ -10,3 +10,6 @@ In the master config add/uncomment:
 module_dirs:
   - /srv/salt/
 ```
+```
+master_job_cache: csyslog
+```
