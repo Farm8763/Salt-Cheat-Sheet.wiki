@@ -25,6 +25,8 @@ Syslog server setup
 4. Uncomment the listener UDP setting:
 `$ModLoad imtcp 
 $InputTCPServerRun 514`
+
+#TODO fix #5
 5. Right below add:
 ```
 $template FromIp,"/var/log/%FROMHOST-IP%.log" 
