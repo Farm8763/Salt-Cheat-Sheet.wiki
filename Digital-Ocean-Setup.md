@@ -34,6 +34,6 @@ $template FromIp,"/var/log/%FROMHOST-IP%.log"
 . ?FromIp & ~ 
 ```
 6. Restart rsyslog `systemctl restart rsyslog.service`
-7. Test 
+7. Test the config
 * from the salt master (using the server IP): `logger --server 10.137.80.209 helloword
 * on the syslog server check for 'helloworld' message: `tail /var/log/messages`
