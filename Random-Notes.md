@@ -16,5 +16,9 @@ master_job_cache: csyslog
 
 Sample output on the masters `/var/log/messages`:
 ```
-Feb 21 00:28:54 centos-s-1vcpu-1gb-tor1-01 /salt-master: {"cmd": "_return", "id": "salt-minion-01", "success": false, "return": {"pkg_|-vim_|-vim_|-installed": {"name": "vim", "changes": {}, "result": false, "comment": "The following packages failed to install/update: vim", "__sls__": "webserver", "__run_num__": 0, "start_time": "00:28:49.590386", "duration": 5362.076, "__id__": "vim"}}, "retcode": 2, "jid": "20200221002836868323", "fun": "state.apply", "fun_args": [], "out": "highstate", "_stamp": "2020-02-21T00:28:54.969268"}
+Feb 21 00:28:54 centos-s-1vcpu-1gb-tor1-01 /salt-master: {"cmd": "_return", "id": "salt-minion-01", "success": false, 
+"return": {"pkg_|-vim_|-vim_|-installed": {"name": "vim", "changes": {}, "result": false, "comment": "The following 
+packages failed to install/update: vim", "__sls__": "webserver", "__run_num__": 0, "start_time": "00:28:49.590386", 
+"duration": 5362.076, "__id__": "vim"}}, "retcode": 2, "jid": "20200221002836868323", "fun": "state.apply", "fun_args": 
+[], "out": "highstate", "_stamp": "2020-02-21T00:28:54.969268"}
 ```
