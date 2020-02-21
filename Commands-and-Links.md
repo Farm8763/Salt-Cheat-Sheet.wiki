@@ -7,6 +7,9 @@ Start/Stop/Restart Minion
 #Debug the minion (Can't have minion running at same time)
 * `salt-minion -l debug`
 
+#Debug the salt master (Can't have another master running at same time)
+* `salt-master -l debug`
+
 #Beacon directory
 * `/etc/salt/beacons.d`
 
