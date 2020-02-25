@@ -10,8 +10,9 @@ Start/Stop/Restart Minion
 #Debug the salt master (Can't have another master running at same time)
 * `salt-master -l debug`
 
-#Beacon directory
+#Beacon directory options (on minion)
 * `/etc/salt/beacons.d`
+* `/etc/salt/minion.d`
 
 #Develop branch http beacon
 * https://docs.saltstack.com/en/develop/ref/beacons/all/salt.beacons.http_status.html
