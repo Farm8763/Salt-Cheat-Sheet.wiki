@@ -1,6 +1,6 @@
 # Running a state on a minion
 ## On the minion
-1. Edit `/etc/salt/minion.d/<pick-a-name>.conf
+1. Edit `/etc/salt/minion.d/<pick-a-name>.conf`
 2. Add:
 ```
 schedule:                     #schedule command, don't change
@@ -13,6 +13,7 @@ schedule:                     #schedule command, don't change
 
 ## On the master
 1. Make sure that the state exists
+2. Optionally, setup a remote job cache
 
 
 TODO: Figure out to do it all from the master
