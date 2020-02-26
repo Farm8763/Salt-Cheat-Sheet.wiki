@@ -1,0 +1,18 @@
+# Running a state on a minion
+## On the minion
+1. Edit `/etc/salt/minion.d/<pick-a-name>.conf
+2. Add:
+```
+schedule:                     #schedule command, don't change
+  job1:                       #give it a name
+    function: state.sls       #don't change this
+    seconds: 10               #frequency
+    args:
+      - webserver             #state name on the Master
+```
+
+## On the master
+1. Make sure that the state exists
+
+
+TODO: Figure out to do it all from the master
