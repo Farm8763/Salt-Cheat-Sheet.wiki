@@ -3,7 +3,7 @@ Seems like for the [syslog returner](https://github.com/saltstack/salt/blob/mast
 So, after some investigation you can't currently use `master_job_cache: syslog` due to required methods for a master job returner not being implemented. This guy tried to use it [Salt Issue](https://github.com/saltstack/salt/issues/37781) , but it looks like they never implemented.
 
 # Custom returner experiment
-Enable custom returners
+Enable custom returners, in the `/etc/salt/master` config add/uncomment:
 ```
 module_dirs:
   - /srv/salt/
