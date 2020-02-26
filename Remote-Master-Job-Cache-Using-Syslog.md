@@ -3,13 +3,14 @@ Seems like for the [syslog returner](https://github.com/saltstack/salt/blob/mast
 So, after some investigation you can't currently use `master_job_cache: syslog` due to required methods for a master job returner not being implemented. This guy tried to use it [Salt Issue](https://github.com/saltstack/salt/issues/37781) , but it looks like they never implemented.
 
 # Custom returner experiment
-## Local syslog on the Salt Master
-Created a 'csyslog' module in `/srv/salt/_returners/csyslog.py` that is basically the syslog returner.
-In the master config add/uncomment:
+Enable custom returners
 ```
 module_dirs:
   - /srv/salt/
 ```
+## Local syslog on the Salt Master
+Created a 'csyslog' module in `/srv/salt/_returners/csyslog.py` that is basically the syslog returner.
+In the master config add/uncomment:
 ```
 master_job_cache: csyslog
 ```
