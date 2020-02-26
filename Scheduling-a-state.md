@@ -13,7 +13,7 @@ schedule:                     #schedule command, don't change
 
 ## On the master
 1. Make sure that the state exists
-2. Optionally, setup a remote job cache
+2. Optionally, [setup a remote job cache](https://github.com/Farm8763/Salt-Cheat-Sheet/wiki/Remote-Master-Job-Cache-Using-Syslog)
 
 
 TODO: Figure out to do it all from the master
