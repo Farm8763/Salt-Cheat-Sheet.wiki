@@ -47,4 +47,12 @@ $template FromIp,"/var/log/%FROMHOST-IP%.log"
 3. Wait a minute for the master to come back up
 
 # Setting up states
-1. Edit /etc/salt/master to enable state tree (https://docs.saltstack.com/en/latest/topics/tutorials/states_pt1.html)
+https://docs.saltstack.com/en/latest/topics/tutorials/states_pt1.html
+1. Edit /etc/salt/master to enable state tree 
+```
+file_roots:
+  base:
+    - /srv/salt
+```
+
+
