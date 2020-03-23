@@ -17,6 +17,7 @@ schedule:                     #schedule command, don't change
 
 
 # Running a state on a minion (from the master)
+## Note: Need to confirm this works, might just be the minion scheduled task
 ## On the master
 1. Edit `/etc/salt/master.d/<pick-a-name>.conf`
 2. Add:
