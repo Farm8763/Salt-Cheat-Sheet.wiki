@@ -25,3 +25,6 @@ Start/Stop/Restart Minion
 
 #Start Salt Master process
 * `salt-master -d`
+
+#Disable scheduled job
+* `salt '*' schedule.disable_job job1`
